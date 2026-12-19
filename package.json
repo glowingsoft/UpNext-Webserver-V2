@@ -4,7 +4,7 @@
   "description": "",
   "main": "backend/server.js",
   "scripts": {
-    "dev": "node init && node initiate && cross-env NODE_ENV=dev nodemon backend/server.js",
+    "dev": "node initiate && node initiate && cross-env NODE_ENV=dev nodemon backend/server.js",
     "prod": "cross-env NODE_ENV=prod node backend/server.js",
     "mobileapps": "cross-env NODE_ENV=mobileapps node backend/server.js",
     "pm2:dev:start": "pm2 start backend/config/ecosystem.config.js --env dev",
